@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite the accompanying article.
+type: dataset
+title: Offshore Mariculture Maps of China (2018, 2020, 2022)
+url: https://github.com/Ainult/Chnia_Mariculture
+authors:
+- family-names: Mo
+  given-names: Zewen
+- family-names: Chen
+  given-names: Yulin
+- family-names: Zhang
+  given-names: Xuan
+- family-names: Wang
+  given-names: Zhipan
+- family-names: Zhang
+  given-names: Qingling
+preferred-citation:
+  type: article
+  title: Spatiotemporal Trends and Zoning Geospatial Assessment in China’s Offshore Mariculture (2018–2022)
+  authors:
+  - family-names: Mo
+    given-names: Zewen
+  - family-names: Chen
+    given-names: Yulin
+  - family-names: Zhang
+    given-names: Xuan
+  - family-names: Wang
+    given-names: Zhipan
+  - family-names: Zhang
+    given-names: Qingling
+  journal: Remote Sensing
+  year: 2025
+  month: 3
+  volume: 17
+  issue: 7
+  start: 1227
+  doi: 10.3390/rs17071227
